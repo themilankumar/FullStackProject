@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="du">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ----------main style------------ -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- ------------Google Fonts-------------- -->
+    <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- --------------Icon pack font-awesome----------- -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Products - ElectroHub</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html"><img src="images/logo.png" style="height:60px;" alt="logo-image"></a>
+                </div>
+                <nav>
+                    <ul id="menu-items">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index2.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="register.html">Account</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html"><img src="images/cart.png" alt="cart" width="30px" height="30px" class="cart-img"></a>
+                <img src="images/menu.png" alt="menu" width="30px" height="30px" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+    </div>
+
+    <div class="small-container mt-5">
+        <h2 class="title">All Products</h2>
+        <div class="row">
+            <div class="col-4 box-container" data-name="Tablet Pc" data-price="1000.99" data-image="images/power-tab.jpeg">
+                <div class="image-overlay"></div>
+                <img src="images/power-tab.jpeg" alt="tablet pc">
+                <h5 class="product_name">Tablet Pc</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Tablet Pc</h3>
+                    <h4 class="content-price">Rs1000.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs1000.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="X-box Console" data-price="2000" data-image="images/ps4-gaming.jpg">
+                <img src="images/ps4-gaming.jpg" alt="Gaming console">
+                <h5 class="product_name">X-box Console</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">X-box Console</h3>
+                    <h4 class="content-price">Rs2000</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs2000</p>
+            </div>
+            <div class="col-4 box-container" data-name="IPhone X" data-price="4999.99" data-image="images/iphonex-phone.jpg">
+                <img src="images/iphonex-phone.jpg" alt="Iphone X">
+                <h5 class="product_name">IPhone X</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">IPhone X</h3>
+                    <h4 class="content-price">Rs4999.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs4999.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="Logitech Super Slim" data-price="199.99" data-image="images/keyboard.jpg">
+                <img src="images/keyboard.jpg" alt="keyboard">
+                <h5 class="product_name">Logitech Super Slim</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Logitech Super Slim</h3>
+                    <h4 class="content-price">Rs199.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs199.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="X-box Console" data-price="2000" data-image="images/Alienware-laptop.png">
+                <img src="images/Alienware-laptop.png" alt="Gaming Laptop">
+                <h5 class="product_name">X-box Console</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">X-box Console</h3>
+                    <h4 class="content-price">Rs2000</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs2000</p>
+            </div>
+            <div class="col-4 box-container" data-name="Canon 12X Pro Shoot" data-price="990" data-image="images/canon-cam.jpg">
+                <img src="images/canon-cam.jpg" alt="Camera">
+                <h5 class="product_name">Canon 12X Pro Shoot</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-o"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Canon 12X Pro Shoot</h3>
+                    <h4 class="content-price">Rs990</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs990</p>
+            </div>
+            <div class="col-4 box-container" data-name="IPhone SE" data-price="4999.99" data-image="images/iphone9-phone.jpg">
+                <img src="images/iphone9-phone.jpg" alt="Iphone SE">
+                <h5 class="product_name">IPhone SE</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">IPhone SE</h3>
+                    <h4 class="content-price">Rs4999.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs4999.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="Samsung Tablet PC" data-price="3999.99" data-image="images/logitech-tab.png">
+                <img src="images/logitech-tab.png" alt="Tablet Pc">
+                <h5 class="product_name">Samsung Tablet PC</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Samsung Tablet PC</h3>
+                    <h4 class="content-price">Rs3999.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs3999.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="Apple Imac" data-price="7999.99" data-image="images/imac.jpg">
+                <img src="images/imac.jpg" alt="Imac">
+                <h5 class="product_name">Apple Imac</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Apple Imac</h3>
+                    <h4 class="content-price">Rs7999.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs7999.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="USB Type-C Thunderbolt" data-price="200" data-image="images/thunderbolt.jpeg">
+                <img src="images/thunderbolt.jpeg" alt="Gaming Laptop">
+                <h5 class="product_name">USB Type-C Thunderbolt</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">USB Type-C Thunderbolt</h3>
+                    <h4 class="content-price">Rs200</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs200</p>
+            </div>
+            <div class="col-4 box-container" data-name="Alienware Laptop" data-price="7000.99" data-image="images/laptop-gaming.jpg">
+                <img src="images/laptop-gaming.jpg" alt="Gaming Laptop">
+                <h5 class="product_name">Alienware Laptop</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Alienware Laptop</h3>
+                    <h4 class="content-price">Rs7000.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs7000.99</p>
+            </div>
+            <div class="col-4 box-container" data-name="Call of Duty MW" data-price="1000.99" data-image="images/cod-ps4.jpg">
+                <img src="images/cod-ps4.jpg" alt="Playstation 4">
+                <h5 class="product_name">Call of Duty MW</h5>
+                <div class="rating">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa_star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="content-details fadeIn-bottom">
+                    <h3 class="content-title">Call of Duty MW</h3>
+                    <h4 class="content-price">Rs1000.99</h4>
+                    <div class="content-btn btn btn-secondary add-to-cart" title="Add to Cart"><i class="fa fa-cart-plus" aria-hidden="true"></i></div>
+                </div>
+                <p class="price_name" >Rs1000.99</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

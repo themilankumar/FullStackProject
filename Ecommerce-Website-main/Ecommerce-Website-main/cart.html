@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ElectroHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html"><img src="images/logo.png" style="height:60px;" alt="logo-image"></a>
+                </div>
+                <nav>
+                    <ul id="menu-items">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index2.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="register.html">Account</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html"><img src="images/cart.png" alt="cart" width="30px" height="30px" class="cart-img"></a>
+                <img src="images/menu.png" alt="menu" width="30px" height="30px" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+    </div>
+
+    <!-- ---- Cart items details ---- -->
+    <div class="small-container cart-page">
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items-container">
+                <!-- Cart items will be injected here by JavaScript -->
+            </tbody>
+        </table>
+
+        <div class="total-price">
+            <table>
+                <tr>
+                    <td>Subtotal</td>
+                    <td id="cart-subtotal">Rs0.00</td>
+                </tr>
+                <tr>
+                    <td>Tax (5%)</td>
+                    <td id="cart-tax">Rs0.00</td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td id="cart-total-price">Rs0.00</td>
+                </tr>
+            </table>
+        </div>
+        <div class="cart-actions">
+            <button id="clear-cart-btn" class="btn btn-danger">Clear Cart</button>
+            <a href="checkout.html" class="btn btn-main">Proceed to Checkout &#8594;</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
